@@ -1,6 +1,6 @@
 # B2A Demo-to-Agent Kit
 
-An open-source **Buyer-Agent Readiness Auditor (`SKILL.md`)** and **Demo-to-Agent evaluation benchmark** designed to help B2B SaaS teams make their product pages verifiable, testable, and recommendable by AI buying agents (ChatGPT, Claude, Perplexity).
+An open-source kit of two Claude Skills, a **Buyer-Agent Readiness Auditor (`b2a-demo-auditor`)** and an **Adaptive Demo Generator (`b2a-demo-generator`)**, designed to help B2B SaaS teams make their product pages verifiable, testable, and recommendable by AI buying agents (ChatGPT, Claude, Perplexity).
 
 Built by **Elaine Nava** · [elainenavapro.fr](https://elainenavapro.fr)
 
@@ -26,9 +26,9 @@ flowchart LR
 
 ---
 
-### Blind Evaluation Results (3-Tier Calibration)
+### Evaluation Results (3-Tier Calibration)
 
-Tested in isolated, context-free conversations using a fictional 45-employee SMB buyer profile (HubSpot + Stripe + Slack):
+All three pages were audited with the same rubric and the same fictional buyer profile: a 45-employee SMB using HubSpot, Stripe and Slack. SyncFlow and Passerel are fictional products created for these tests. Passerel and SyncFlow (After) were audited one after the other in the same Claude conversation, so these are not blind tests.
 
 | Test Page | Profile | Score | Verdict |
 | :--- | :--- | :--- | :--- |
@@ -44,10 +44,13 @@ Tested in isolated, context-free conversations using a fictional 45-employee SMB
 b2a-demo-to-agent-kit/
 ├── README.md
 ├── skills/
-│   └── b2a-demo-auditor/
-│       └── SKILL.md                 # 5-criteria rubric (0-2 pts) + anti-hallucination rules
+│   ├── b2a-demo-auditor/
+│   │   └── SKILL.md                 # 5-criteria rubric (0-2 pts) + anti-hallucination rules
+│   └── b2a-demo-generator/
+│       └── SKILL.md                 # Fit check, tailored trace, pricing simulation
 └── examples/
     ├── passerel-page-moyenne.md     # Mid-tier SaaS test fixture (scored 5/10)
     ├── syncflow-page-apres.md       # Full Demo-to-Agent spec fixture (scored 9/10)
-    └── blind-eval-reports.md        # Unedited outputs from isolated Claude sessions
+    ├── audit-reports.md             # Condensed audit reports for the three test pages
+    └── adaptive-demos-by-prospect.md # Generator test on two buyer profiles
 ```

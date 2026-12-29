@@ -1,6 +1,6 @@
-# Blind Evaluation Reports — `b2a-demo-auditor`
+# Evaluation Reports: `b2a-demo-auditor`
 
-> **Test Protocol:** Each product page was audited in an isolated, context-free Claude conversation with only the `b2a-demo-auditor` Skill enabled.  
+> **Test Protocol:** All three pages were audited with the `b2a-demo-auditor` Skill, using the same rubric and buyer profile. Passerel and SyncFlow (After) were audited one after the other in the same Claude conversation, so these are not blind tests. Reports are condensed.  
 > **Buyer Context:** Operations Director of a 45-employee SMB using HubSpot, Stripe, and Slack.
 
 ---
