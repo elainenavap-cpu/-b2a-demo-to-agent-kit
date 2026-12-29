@@ -1,6 +1,6 @@
 ---
 name: b2a-demo-auditor
-description: Audit a B2B SaaS product page as an AI buying agent: score its B2A Demo Readiness out of 10 and list the claims it cannot verify. Use when asked for a B2A or agent-readiness audit.
+description: "Audit a B2B SaaS product page as an AI buying agent: score its B2A Demo Readiness out of 10 and list the claims it cannot verify. Use when asked for a B2A or agent-readiness audit."
 ---
 
 <job>

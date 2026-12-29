@@ -49,6 +49,7 @@ b2a-demo-to-agent-kit/
 │   └── b2a-demo-generator/
 │       └── SKILL.md                 # Fit check, tailored trace, pricing simulation
 └── examples/
+    ├── syncflow-page-avant.md       # Marketing-only test fixture (scored 0/10)
     ├── passerel-page-moyenne.md     # Mid-tier SaaS test fixture (scored 5/10)
     ├── syncflow-page-apres.md       # Full Demo-to-Agent spec fixture (scored 9/10)
     ├── audit-reports.md             # Condensed audit reports for the three test pages
